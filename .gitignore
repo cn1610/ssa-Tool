@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+bin/
+
+# Release packages
+release/
+*.tar.gz
+ssa-tool-*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Test files
+/tmp/
+
+# Daemon state
+/tmp/ssa_state/
