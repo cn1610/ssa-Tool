@@ -7,12 +7,19 @@ release/
 *.tar.gz
 ssa-tool-*/
 
-# IDE
+# IDE and Cursor AI
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
+.cursor/
+.cursorrules
+.folder.md
+**/.folder.md
+
+# Templates
+templates/
 
 # macOS
 .DS_Store
